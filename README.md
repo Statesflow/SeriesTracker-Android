@@ -1,6 +1,6 @@
 # SeriesTracker
 
-C'est une application Android permettant de lister les séries TV les plus populaires, développée dans le cadre du cours de Développement Mobile Android (ESEO-S8).
+C'est une application Android permettant de lister les séries TV les plus populaires, développée dans le cadre du cours de Développement Mobile Android .
 
 ## Aperçu
 
